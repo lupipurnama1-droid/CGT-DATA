@@ -1,4 +1,3 @@
 # whitelist UID - 1 UID per baris
 # contoh:
-12345678
-87654321
+737342
