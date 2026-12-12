@@ -1,3 +1,2 @@
 # whitelist UID - 1 UID per baris
 # contoh:
-737342
